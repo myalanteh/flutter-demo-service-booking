@@ -1,46 +1,46 @@
-# Service Booking
+# Flutter Demo Service Booking
 
-A simple cross-platform Flutter service booking app for Android and iOS with service cards, booking form, and appointment list.
+> Flutter Demo Service Booking — sample project by Alan Teh (MyAlanteh)
 
-## Features
+## Overview
 
-- Clean Flutter Material 3 user interface
-- Android and iOS compatible Flutter structure
-- Simple state management using StatefulWidget
-- Beginner-friendly code organization
-- Ready for GitHub portfolio upload
+Flutter Demo Service Booking — sample project by Alan Teh (MyAlanteh). This repository is a **sample project** demonstrating practical Flutter, Dart work by [Alan Teh — MyAlanteh](https://github.com/myalanteh).
 
-## Technologies Used
+## What is inside
 
-- Flutter
-- Dart
-- Material Design
+| File / folder | Purpose |
+| --- | --- |
+| `.gitignore` | Git ignore rules |
+| `LICENSE` | Licence |
+| `lib` | Project file |
+| `pubspec.yaml` | Flutter project manifest |
+| `test` | Project file |
 
-## Getting Started
+## Tech stack
 
-1. Install Flutter SDK.
-2. Open this project folder in VS Code or Android Studio.
-3. Run:
+`Flutter`, `Dart`
+
+## Getting started
 
 ```bash
 flutter pub get
 flutter run
 ```
 
-## Build Commands
+## Notes
 
-Android APK:
+- Sample/demonstration code: review and adapt before using it in production.
+- No warranty is provided. Third-party assets, plugins and trademarks belong to their respective owners.
+- Screenshots and live examples of related work: [myalanteh.site/services](https://myalanteh.site/services).
 
-```bash
-flutter build apk
-```
+## About the developer
 
-iOS build, requires macOS and Xcode:
+**Alan Teh — MyAlanteh** · WordPress · CRM · Automation · PHP · Cloudflare
 
-```bash
-flutter build ios
-```
+- Website: https://myalanteh.site
+- Custom work and quotes: https://myalanteh.site/services
+- Email: support@myalanteh.site
 
-## Portfolio Note
+## Licence
 
-This project is designed as a simple freelance/developer portfolio project to demonstrate Flutter UI development, forms, lists, and cross-platform mobile app structure.
+All rights reserved by the author unless a `LICENSE` file in this repository states otherwise.
